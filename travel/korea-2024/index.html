@@ -4,69 +4,114 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="高校2年の夏、16歳で韓国へ一人旅に出ました。下関からフェリーで釜山へ、鉄道でソウルへ向かった7泊8日の旅の記録です。">
-  <meta name="theme-color" content="#0d1933">
+  <meta name="theme-color" content="#faf9f5">
   <title>海を渡ってソウルへ｜teru_luceの旅の記録</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700&display=swap">
   <style>
-    :root { color-scheme:light; --navy:#0d1933; --white:#fbfcfe; --ink:#1c2740; --muted:#56627a; --blue:#1d4f91; --lamp:#f4bd6a; --line:#dbe2ee; --mist:#eef3fa;
-      --mincho:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif; }
-    * { box-sizing:border-box; }
-    html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
-    body { margin:0; background:var(--white); color:var(--ink); font:1rem/1.95 "Hiragino Sans","Yu Gothic Medium","Noto Sans JP",system-ui,sans-serif; line-break:strict; overflow-wrap:anywhere; }
-    a { color:var(--blue); text-underline-offset:.25em; }
-    a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
-    .wrap { width:min(100% - 3rem, 36rem); margin-inline:auto; }
-    .hero { background:var(--navy); color:#eef2fa; }
-    .bar { display:flex; justify-content:space-between; align-items:center; gap:1rem; width:min(100% - 3rem, 58rem); margin-inline:auto; padding:.6rem 0; border-bottom:1px solid #ffffff24; font-size:.82rem; }
-    .bar a { color:inherit; padding:.35rem 0; }
-    .bar .name { font-weight:700; letter-spacing:.08em; text-decoration:none; font-size:.95rem; }
-    .title { padding:3.6rem 0 3rem; }
-    .date { margin:0 0 .9rem; color:var(--lamp); font-size:.8rem; font-weight:700; letter-spacing:.14em; }
-    h1,h2 { font-family:var(--mincho); font-weight:700; line-height:1.45; text-wrap:balance; }
-    h1 { margin:0 0 1.7rem; font-size:clamp(2rem,9.4vw,3.6rem); letter-spacing:.04em; }
-    .title p:not(.date) { margin:0 0 .8rem; color:#cfd8ea; }
-    .route { list-style:none; margin:2.4rem 0 0; padding:1.6rem 0 0; border-top:1px solid #ffffff24; display:grid; grid-template-columns:auto 1fr auto 1fr auto; align-items:end; column-gap:.6rem; }
-    .route li { text-align:center; line-height:1.4; }
-    .stop { font:700 clamp(1.05rem,4.6vw,1.35rem)/1.4 var(--mincho); white-space:nowrap; }
-    .stop::after { content:""; display:block; width:.65rem; height:.65rem; margin:.5rem auto 0; border-radius:50%; background:var(--lamp); box-shadow:0 0 0 4px #f4bd6a2e; }
-    .leg { font-size:.75rem; letter-spacing:.05em; color:var(--lamp); white-space:nowrap; }
-    .leg::after { content:""; display:block; margin:.6rem 0 .25rem; border-top:2px solid #8fa6d0; }
-    .leg.sea::after { border-top-style:dashed; }
-    main { padding:1.2rem 0 4rem; }
-    section { padding-top:3.2rem; }
-    .day { display:flex; align-items:center; gap:.8rem; margin:0 0 .5rem; color:var(--blue); font-size:.76rem; font-weight:700; letter-spacing:.14em; }
-    .day::after { content:""; flex:1; border-top:1px solid var(--line); }
-    h2 { margin:0 0 1.1rem; font-size:clamp(1.4rem,6vw,1.75rem); }
-    p { margin:0 0 1.15rem; }
-    aside { margin:1.8rem 0 0; padding:1rem 1.15rem; background:var(--mist); border-radius:.4rem; font-size:.875rem; line-height:1.85; color:var(--muted); }
-    aside strong { display:block; color:var(--ink); }
-    aside p { margin:.2rem 0 0; }
-    .last { margin-top:3.2rem; padding-top:2rem; border-top:1px solid var(--line); font:600 1.12rem/2 var(--mincho); }
-    table { width:100%; border-collapse:collapse; font-size:.94rem; margin:0 0 1rem; }
-    th,td { padding:.6rem 0; border-bottom:1px solid var(--line); text-align:left; font-weight:400; }
-    td,thead th:last-child { text-align:right; padding-left:1rem; white-space:nowrap; font-variant-numeric:tabular-nums; }
-    thead th { color:var(--muted); font-size:.78rem; border-bottom:2px solid var(--navy); }
-    tfoot th,tfoot td { font-weight:700; border-bottom:2px solid var(--navy); }
-    .note { color:var(--muted); font-size:.84rem; line-height:1.8; }
-    footer { background:var(--navy); color:#eef2fa; padding:1.6rem 0; font-size:.88rem; }
-    footer a { color:inherit; }
-    @media (min-width:48rem) { body { font-size:1.0625rem; } .title { padding:5.5rem 0 4.5rem; } }
+    :root {
+      color-scheme: light;
+      --paper: #faf9f5;
+      --ink: #252b26;
+      --muted: #535e54;
+      --green: #275646;
+      --rule: #d4d7ca;
+      --serif: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+      --sans: "Hiragino Sans", "Yu Gothic Medium", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.95 var(--sans);
+      line-break: strict;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--green); text-underline-offset: .23em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .wrap { width: min(calc(100% - 2.5rem), 41rem); margin-inline: auto; }
+    .hero { border-bottom: 1px solid var(--rule); }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      width: min(calc(100% - 2.5rem), 66rem);
+      border-bottom: 1px solid var(--rule);
+      margin-inline: auto;
+      min-height: 3.5rem;
+    }
+    .bar a { display: inline-flex; align-items: center; min-height: 44px; }
+    .bar .name { color: var(--ink); font: 700 1.12rem/1 Georgia, serif; letter-spacing: .035em; text-decoration: none; }
+    .bar .cost-link { font-size: .84rem; }
+    .title { padding-top: clamp(3rem, 9vw, 6.25rem); padding-bottom: clamp(1.9rem, 5vw, 3rem); }
+    .date { margin: 0 0 .75rem; color: var(--green); font-size: .82rem; font-weight: 650; }
+    h1, h2 { font-family: var(--serif); font-weight: 700; line-height: 1.44; }
+    h1 { font-size: clamp(2.2rem, 7.8vw, 4rem); margin: 0 0 1.35rem; letter-spacing: .025em; }
+    .title p:not(.date) { max-width: 36rem; margin-bottom: .6rem; }
+    .title .opening { font-weight: 650; }
+    .route {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: .2rem .55rem;
+      list-style: none;
+      padding: .85rem 0 0;
+      margin: 1.55rem 0 0;
+      border-top: 1px solid var(--rule);
+    }
+    .stop { white-space: nowrap; font-weight: 700; }
+    .leg { font-size: .74rem; color: var(--muted); white-space: nowrap; }
+    .leg::after { content: " →"; color: var(--green); }
+    main { padding: 0 0 3.4rem; }
+    section { position: relative; padding-top: 2.75rem; }
+    .day { margin: 0 0 .28rem; font-size: .79rem; font-variant-numeric: tabular-nums; color: var(--muted); }
+    h2 { margin: 0 0 1rem; font-size: clamp(1.42rem, 5.7vw, 1.8rem); text-wrap: balance; }
+    p { margin: 0 0 .95rem; }
+    aside {
+      margin: 1.45rem 0 0;
+      padding: .15rem 0 .15rem .95rem;
+      border-inline-start: 2px solid var(--green);
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.85;
+    }
+    aside strong { display: block; color: var(--green); }
+    aside p { margin: .2rem 0 0; }
+    .last { margin-top: 1.4rem; font: 600 1.12rem/1.9 var(--serif); }
+    #cost { padding-top: 1.4rem; border-top: 1px solid var(--rule); }
+    table { width: 100%; border-collapse: collapse; font-size: .94rem; margin: 0 0 1rem; }
+    th, td { padding: .52rem 0; border-bottom: 1px solid var(--rule); text-align: left; font-weight: 400; }
+    td, thead th:last-child { text-align: right; padding-left: .75rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    thead th { color: var(--muted); font-size: .82rem; font-weight: 650; }
+    tfoot th, tfoot td { font-weight: 700; border-bottom-color: var(--green); }
+    .note { color: var(--muted); font-size: .86rem; line-height: 1.8; }
+    footer { border-top: 1px solid var(--rule); padding: 1.15rem 0; font-size: .88rem; }
+    footer a { display: inline-flex; align-items: center; min-height: 44px; }
+    @media (min-width: 52rem) {
+      body { font-size: 1.0625rem; }
+      section { padding-top: 3.4rem; }
+    }
+    @media (min-width: 64rem) {
+      .day { position: absolute; right: calc(100% + 1.55rem); top: 3.78rem; white-space: nowrap; }
+    }
   </style>
 </head>
 <body>
   <header class="hero">
     <nav class="bar" aria-label="サイト内">
       <a class="name" href="https://teruluce.github.io/">teru_luce</a>
-      <a href="https://teruluce.github.io/">トップに戻る</a>
+      <a class="cost-link" href="#cost">旅の費用</a>
     </nav>
     <div class="wrap title">
       <p class="date">2024年8月　7泊8日の一人旅</p>
       <h1>海を渡って<wbr>ソウルへ</h1>
-      <p>高校2年の夏、16歳で韓国へ一人旅に出ました。</p>
+      <p class="opening">高校2年の夏、16歳で韓国へ一人旅に出ました。</p>
       <p>下関までは在来線と夜行バス。釜山まではフェリー、ソウルまでは鉄道です。かつて日本と朝鮮半島を結んだ道のりの一部を、いまの交通機関でたどってみたいと思いました。</p>
-      <ol class="route" aria-label="下関からフェリーで釜山へ、釜山からKTXでソウルへ">
+      <ol class="route" role="list" aria-label="下関からフェリーで釜山へ、釜山からKTXでソウルへ">
         <li class="stop">下関</li>
         <li class="leg sea">フェリー</li>
         <li class="stop">釜山</li>

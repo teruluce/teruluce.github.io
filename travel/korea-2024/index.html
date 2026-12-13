@@ -3,79 +3,152 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="2024年夏、青春18きっぷと夜行バスで下関へ。関釜フェリーで釜山に渡り、KTXでソウルへ向かった7泊8日の一人旅。">
+  <meta name="description" content="高校2年の夏、16歳で韓国へ一人旅に出ました。下関からフェリーで釜山へ、鉄道でソウルへ向かった7泊8日の旅の記録です。">
+  <meta name="theme-color" content="#0d1933">
   <title>海を渡ってソウルへ｜teru_luceの旅の記録</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700&display=swap">
   <style>
-    :root { color-scheme: light; --paper:#f4ecd8; --card:#fbf6e8; --ink:#392b22; --wine:#7a2e3a; --muted:#5e4a39; --line:#baaa86; }
+    :root { color-scheme:light; --navy:#0d1933; --white:#fbfcfe; --ink:#1c2740; --muted:#56627a; --blue:#1d4f91; --lamp:#f4bd6a; --line:#dbe2ee; --mist:#eef3fa;
+      --mincho:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif; }
     * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.92 system-ui,sans-serif; }
-    a { color:var(--wine); text-underline-offset:.22em; }
-    a:focus-visible { outline:2px solid var(--wine); outline-offset:4px; }
-    .wrap { width:min(100% - 2.5rem, 46rem); margin-inline:auto; }
-    header { border-bottom:1px solid var(--line); }
-    header .wrap { padding:.8rem 0; }
-    header a { text-decoration:none; font:700 1.12rem Georgia,serif; letter-spacing:.06em; }
-    main { padding-bottom:3rem; }
-    .intro { padding:clamp(2.8rem,8vw,5.9rem) 0 2rem; border-bottom:3px double var(--line); }
-    .date { margin:0; color:var(--wine); font-size:.84rem; font-weight:700; letter-spacing:.09em; }
-    h1,h2 { font-family:"Hiragino Mincho ProN","Yu Mincho",serif; line-height:1.38; }
-    h1 { margin:.55rem 0 .7rem; font-size:clamp(2.15rem,7.5vw,3.55rem); letter-spacing:.03em; }
-    .subtitle { color:var(--muted); margin:0 0 1.6rem; }
-    section { margin:2.45rem 0; }
-    h2 { color:var(--wine); font-size:clamp(1.35rem,4.9vw,1.7rem); margin:0 0 .75rem; }
-    p { margin:0 0 1rem; }
-    .route { padding:1rem 1.2rem; background:var(--card); border-left:.2rem solid var(--wine); margin:1.6rem 0 0; }
-    .route p { margin:0; }
-    table { border-collapse:collapse; width:100%; background:var(--card); margin:0 0 1rem; }
-    caption { text-align:left; font-weight:600; padding-bottom:.45rem; }
-    th,td { text-align:left; padding:.48rem .65rem; border-bottom:1px solid var(--line); vertical-align:top; }
-    td:last-child,th:last-child { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
-    tfoot { font-weight:700; }
-    small { color:var(--muted); font-size:.88rem; }
-    footer { border-top:1px solid var(--line); padding:1rem 0 2rem; font-size:.9rem; }
+    html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+    body { margin:0; background:var(--white); color:var(--ink); font:1rem/1.95 "Hiragino Sans","Yu Gothic Medium","Noto Sans JP",system-ui,sans-serif; line-break:strict; overflow-wrap:anywhere; }
+    a { color:var(--blue); text-underline-offset:.25em; }
+    a:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+    .wrap { width:min(100% - 3rem, 36rem); margin-inline:auto; }
+    .hero { background:var(--navy); color:#eef2fa; }
+    .bar { display:flex; justify-content:space-between; align-items:center; gap:1rem; width:min(100% - 3rem, 58rem); margin-inline:auto; padding:.6rem 0; border-bottom:1px solid #ffffff24; font-size:.82rem; }
+    .bar a { color:inherit; padding:.35rem 0; }
+    .bar .name { font-weight:700; letter-spacing:.08em; text-decoration:none; font-size:.95rem; }
+    .title { padding:3.6rem 0 3rem; }
+    .date { margin:0 0 .9rem; color:var(--lamp); font-size:.8rem; font-weight:700; letter-spacing:.14em; }
+    h1,h2 { font-family:var(--mincho); font-weight:700; line-height:1.45; text-wrap:balance; }
+    h1 { margin:0 0 1.7rem; font-size:clamp(2rem,9.4vw,3.6rem); letter-spacing:.04em; }
+    .title p:not(.date) { margin:0 0 .8rem; color:#cfd8ea; }
+    .route { list-style:none; margin:2.4rem 0 0; padding:1.6rem 0 0; border-top:1px solid #ffffff24; display:grid; grid-template-columns:auto 1fr auto 1fr auto; align-items:end; column-gap:.6rem; }
+    .route li { text-align:center; line-height:1.4; }
+    .stop { font:700 clamp(1.05rem,4.6vw,1.35rem)/1.4 var(--mincho); white-space:nowrap; }
+    .stop::after { content:""; display:block; width:.65rem; height:.65rem; margin:.5rem auto 0; border-radius:50%; background:var(--lamp); box-shadow:0 0 0 4px #f4bd6a2e; }
+    .leg { font-size:.75rem; letter-spacing:.05em; color:var(--lamp); white-space:nowrap; }
+    .leg::after { content:""; display:block; margin:.6rem 0 .25rem; border-top:2px solid #8fa6d0; }
+    .leg.sea::after { border-top-style:dashed; }
+    main { padding:1.2rem 0 4rem; }
+    section { padding-top:3.2rem; }
+    .day { display:flex; align-items:center; gap:.8rem; margin:0 0 .5rem; color:var(--blue); font-size:.76rem; font-weight:700; letter-spacing:.14em; }
+    .day::after { content:""; flex:1; border-top:1px solid var(--line); }
+    h2 { margin:0 0 1.1rem; font-size:clamp(1.4rem,6vw,1.75rem); }
+    p { margin:0 0 1.15rem; }
+    aside { margin:1.8rem 0 0; padding:1rem 1.15rem; background:var(--mist); border-radius:.4rem; font-size:.875rem; line-height:1.85; color:var(--muted); }
+    aside strong { display:block; color:var(--ink); }
+    aside p { margin:.2rem 0 0; }
+    .last { margin-top:3.2rem; padding-top:2rem; border-top:1px solid var(--line); font:600 1.12rem/2 var(--mincho); }
+    table { width:100%; border-collapse:collapse; font-size:.94rem; margin:0 0 1rem; }
+    th,td { padding:.6rem 0; border-bottom:1px solid var(--line); text-align:left; font-weight:400; }
+    td,thead th:last-child { text-align:right; padding-left:1rem; white-space:nowrap; font-variant-numeric:tabular-nums; }
+    thead th { color:var(--muted); font-size:.78rem; border-bottom:2px solid var(--navy); }
+    tfoot th,tfoot td { font-weight:700; border-bottom:2px solid var(--navy); }
+    .note { color:var(--muted); font-size:.84rem; line-height:1.8; }
+    footer { background:var(--navy); color:#eef2fa; padding:1.6rem 0; font-size:.88rem; }
+    footer a { color:inherit; }
+    @media (min-width:48rem) { body { font-size:1.0625rem; } .title { padding:5.5rem 0 4.5rem; } }
   </style>
 </head>
 <body>
-<header><div class="wrap"><a href="https://teruluce.github.io/">teru_luce</a></div></header>
-<main class="wrap">
-  <article>
-    <div class="intro">
-      <p class="date">2024年8月 · 7泊8日</p>
-      <h1>海を渡ってソウルへ</h1>
-      <p class="subtitle">在来線・夜行バス・フェリーで向かった韓国一人旅</p>
-      <p>2024年の夏、在来線と夜行バスで下関へ向かい、船で釜山に渡り、鉄道でソウルまで北上しました。かつて日本と朝鮮半島を結んだ移動経路の一部を、いまの交通機関でたどってみたい。韓国の街を自分の足で歩き、道中で歴史に触れたい。そう思って選んだ道のりです。</p>
-      <div class="route">
-        <p><strong>往路</strong>　大阪 → 博多 → 下関 → 釜山 → ソウル</p>
-        <p><strong>復路</strong>　ソウル → 釜山 → 下関 → 門司港・博多 → 大阪</p>
-      </div>
+<article>
+  <header class="hero">
+    <nav class="bar" aria-label="サイト内">
+      <a class="name" href="https://teruluce.github.io/">teru_luce</a>
+      <a href="https://teruluce.github.io/">トップに戻る</a>
+    </nav>
+    <div class="wrap title">
+      <p class="date">2024年8月　7泊8日の一人旅</p>
+      <h1>海を渡って<wbr>ソウルへ</h1>
+      <p>高校2年の夏、16歳で韓国へ一人旅に出ました。</p>
+      <p>下関までは在来線と夜行バス。釜山まではフェリー、ソウルまでは鉄道です。かつて日本と朝鮮半島を結んだ道のりの一部を、いまの交通機関でたどってみたいと思いました。</p>
+      <ol class="route" aria-label="下関からフェリーで釜山へ、釜山からKTXでソウルへ">
+        <li class="stop">下関</li>
+        <li class="leg sea">フェリー</li>
+        <li class="stop">釜山</li>
+        <li class="leg">KTX</li>
+        <li class="stop">ソウル</li>
+      </ol>
     </div>
+  </header>
+
+  <main class="wrap">
     <section>
+      <h2>飛行機ではなく、船と鉄道で</h2>
+      <p>韓国へは飛行機でも行けます。それでも私が選んだのは、船と鉄道でした。</p>
+      <p>昔の人が通った道の一部を、自分でたどる。韓国の街を自分の足で歩き、道中で歴史に触れる。そんな旅がしたかったのです。</p>
+    </section>
+
+    <section>
+      <p class="day">1日目 – 2日目</p>
       <h2>在来線と夜行バスで西へ</h2>
-      <p>初日は青春18きっぷで普通列車と快速列車を乗り継ぎました。熱海で途中下車し、浜松、豊橋、米原を経て、夕方に大阪へ。博多行きの夜行バスでは座席が狭く、なかなか眠れませんでした。</p>
-      <p>翌朝は博多の街を少し歩き、小倉でラーメンを食べてから下関の国際ターミナルへ。夜、関釜フェリーに乗り、船内で知り合った人と話しながら海の上で一夜を過ごしました。</p>
+      <p>初日は青春18きっぷで、普通列車と快速列車を乗り継ぎました。熱海で途中下車し、浜松、豊橋、米原を通って、夕方に大阪へ着きました。</p>
+      <p>大阪からは博多行きの夜行バスです。座席が狭く、なかなか眠れませんでした。</p>
+      <p>翌朝は博多の街を少し歩きました。小倉でラーメンを食べてから、下関の国際ターミナルへ向かいました。</p>
     </section>
+
     <section>
-      <h2>釜山で歴史と向き合う</h2>
-      <p>3日目の朝、釜山に到着。宿に荷物を預け、バスで国立日帝強制動員歴史館へ向かいました。今回の旅で訪ねたいと考えていた場所の一つです。その後は甘川文化村にも足を延ばしました。釜山で食べたキムチは、辛さよりも酸味が印象に残っています。</p>
+      <p class="day">2日目の夜</p>
+      <h2>下関で、船に乗る</h2>
+      <p>夜、下関から関釜フェリーに乗りました。陸路はここでいったん終わりです。たどりたかった道のりの、海の区間が始まります。</p>
+      <p>船内では、知り合った人と話しながら一夜を過ごしました。</p>
+      <aside>
+        <strong>歴史メモ：関釜連絡船</strong>
+        <p>下関と釜山の間では、1905年9月から関釜連絡船が運航していました。日本の山陽線と朝鮮半島の京釜鉄道を結ぶ航路で、第二次世界大戦の終わりごろまで続きました。現在の関釜フェリーとは別のものです。（参考：<a href="https://kotobank.jp/word/%E9%96%A2%E9%87%9C%E9%80%A3%E7%B5%A1%E8%88%B9-238546">コトバンク「関釜連絡船」</a>）</p>
+      </aside>
     </section>
+
     <section>
-      <h2>KTXでソウルへ</h2>
-      <p>4日目はKTXで北へ向かいました。窓口で取れたのは立席でしたが、車掌の案内で途中から座ることができました。ソウルに着いてからは南大門市場の周辺を歩き、崇礼門を眺め、トッポキを食べました。</p>
-      <p>翌日は景福宮から韓屋の並ぶ町並みを巡り、漢江へ。旧ソウル駅舎にも立ち寄りました。下関から船に乗り、釜山から列車を乗り継いだ先で、昔の鉄道の面影が残る駅舎にたどり着きました。夜は明洞を経て南山に上り、ソウルの夜景を眺めました。</p>
+      <p class="day">3日目</p>
+      <h2>釜山の歴史館を訪ねる</h2>
+      <p>朝、釜山に着きました。宿に荷物を預け、バスで国立日帝強制動員歴史館へ向かいました。</p>
+      <p>この旅で訪ねたいと考えていた場所の一つです。道のりをたどるだけでなく、歴史にも触れたい。そう思って選んだ行き先でした。</p>
+      <p>そのあとは甘川文化村にも足を延ばしました。釜山で食べたキムチは、辛さよりも酸味が印象に残っています。</p>
     </section>
+
     <section>
+      <p class="day">4日目</p>
+      <h2>KTXで北へ</h2>
+      <p>釜山からソウルへはKTXに乗りました。窓口で取れたのは立席でしたが、車掌さんの案内で途中から座ることができました。</p>
+      <p>ソウルに着いてからは、南大門市場の周りを歩きました。崇礼門を眺め、トッポキも食べました。</p>
+    </section>
+
+    <section>
+      <p class="day">5日目</p>
+      <h2>旧ソウル駅舎に着く</h2>
+      <p>景福宮から韓屋の並ぶ町を巡り、漢江へ。旧ソウル駅舎にも立ち寄りました。</p>
+      <p>昔の鉄道の面影が残る駅舎です。下関から船に乗り、釜山から列車で北へ進んできました。船と鉄道を選んだ旅が、ここにつながりました。</p>
+      <p>夜は明洞を通って南山に上り、ソウルの夜景を眺めました。</p>
+      <aside>
+        <strong>歴史メモ：旧ソウル駅舎</strong>
+        <p>1925年9月に完成した建物で、当初の名前は京城駅でした。現在は「文化駅ソウル284」という文化施設になっています。（参考：<a href="https://japanese.seoul.go.kr/?p=105866">ソウル市公式日本語サイト</a>）</p>
+      </aside>
+    </section>
+
+    <section>
+      <p class="day">6日目</p>
       <h2>帰りの海</h2>
-      <p>6日目は明洞を歩いたあと、KTXで釜山へ戻りました。下関行きのフェリーの食堂で定食を食べ、船上から港の夜景を眺めました。</p>
-      <p>翌朝は下関から小倉や門司港へ。博多でまたラーメンを食べ、夜行バスで大阪へ戻りました。最終日は京都の東寺に立ち寄り、名古屋できしめんを食べました。静岡では親戚と食事をし、再び在来線で東へ向かいました。</p>
+      <p>明洞を歩いたあと、KTXで釜山へ戻りました。</p>
+      <p>下関行きのフェリーでは、食堂で定食を食べました。船の上から眺めたのは、港の夜景です。</p>
     </section>
+
     <section>
-      <h2>旅を終えて</h2>
-      <p>海を渡る距離も、鉄道で北へ進む道のりも、自分で移動したからこそ実感をもって思い返せます。車掌の案内や、船で出会った人との会話も記憶に残っています。歴史を知りたいと思って出た旅でしたが、今でも思い出すのは、道中で人に助けてもらった場面です。</p>
+      <p class="day">7日目 – 8日目</p>
+      <h2>寄り道しながら東へ</h2>
+      <p>翌朝は下関から小倉や門司港へ向かいました。博多でまたラーメンを食べ、夜行バスで大阪へ戻りました。</p>
+      <p>最終日は京都の東寺に立ち寄り、名古屋できしめんを食べました。静岡では親戚と食事をしました。そしてまた在来線に乗り、東へ向かいました。</p>
+      <p class="last">歴史を知りたいと思って出た旅でした。それでも今思い出すのは、KTXの車掌さんのように、道中で人に助けてもらった場面です。</p>
     </section>
-    <section>
-      <h2>旅の費用</h2>
+
+    <section aria-labelledby="cost">
+      <h2 id="cost">旅の費用</h2>
+      <p class="note">2024年の旅で記録した主な支出の小計です。旅行全体の総額や、現在の料金ではありません。</p>
       <table>
-        <caption>2024年の旅で記録した主な支出</caption>
         <thead><tr><th scope="col">項目</th><th scope="col">金額</th></tr></thead>
         <tbody>
           <tr><th scope="row">宿泊3泊</th><td>25,626円</td></tr>
@@ -85,12 +158,12 @@
           <tr><th scope="row">Nソウルタワー</th><td>1,698円</td></tr>
           <tr><th scope="row">eSIM</th><td>1,400円</td></tr>
         </tbody>
-        <tfoot><tr><th scope="row">小計</th><td>68,525円</td></tr></tfoot>
+        <tfoot><tr><th scope="row">主な支出の小計</th><td>68,525円</td></tr></tfoot>
       </table>
-      <p><small>下関で支払ったフェリー諸費用3,020円、釜山で支払った20,000ウォン、青春18きっぷ、食費などは小計に含みません。</small></p>
+      <p class="note">下関で支払ったフェリー諸費用3,020円、釜山で支払った20,000ウォン、青春18きっぷ、食費などは含んでいません。</p>
     </section>
-  </article>
-</main>
-<footer><div class="wrap"><a href="https://teruluce.github.io/">teru_luce トップへ戻る</a></div></footer>
+  </main>
+</article>
+<footer><div class="wrap"><a href="https://teruluce.github.io/">teru_luce トップに戻る</a></div></footer>
 </body>
 </html>

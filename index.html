@@ -28,13 +28,11 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#fffbf2;color:#193852;font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
-header{position:relative;isolation:isolate;display:grid;align-content:center;padding:3rem 8%;min-height:33.333vw;background:#ffebcd;border-bottom:1px solid #c6ab76}
-header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% center;z-index:-1}
-h1{font-size:clamp(4rem,7.3vw,10rem);font-weight:400;line-height:1.1;letter-spacing:-.045em;margin:12px 0 20px}
-p{margin:0;line-height:2;font-size:clamp(.9rem,1.15vw,1.3rem);letter-spacing:.05em}
-small,h2{font:600 .72rem/1.5 Arial,sans-serif;letter-spacing:.23em;color:#895428}
-small{display:flex;gap:12px;align-items:center}
-small:before{content:"✦";font-size:1.35rem}
+header{display:grid;grid-template-columns:1fr auto;align-items:center}
+header img{grid-column:1/-1;width:100%;height:auto;display:block;object-fit:cover;object-position:55% center;border-block:1px solid #bc995c}
+h1{margin:16px 0 18px 7vw;font-size:2.55rem;font-weight:400;letter-spacing:-.04em;line-height:1}
+p{margin:0 7vw 0 0;font-size:.88rem;letter-spacing:.1em}
+h2{font:600 .72rem/1.5 Arial,sans-serif;letter-spacing:.23em;color:#895428}
 nav,footer{width:min(86%,1160px);margin:auto}
 h2{display:flex;align-items:center;gap:18px;margin:40px 0 32px}
 h2:before,h2:after{content:"";height:1px;background:#d4c4a4;flex:1}
@@ -54,17 +52,13 @@ footer{display:flex;justify-content:space-between;align-items:center;border-top:
 footer a{font:1rem Georgia,serif;color:#193852;display:flex;align-items:center;gap:8px}
 footer svg{width:18px;height:18px}
 @media(max-width:900px){
- header{padding:36px 6%;min-height:38vw}
- h1{font-size:7vw}
- p{font-size:.82rem}
  .links a{padding:4px 6%}
 }
 @media(max-width:740px){
- header{text-align:center;padding:26px 0 49vw;background:linear-gradient(#fff0d8,#ffebcd)}
- header img{top:auto;height:50vw;object-position:right bottom;mask-image:linear-gradient(transparent,#000 12%)}
- small{justify-content:center;font-size:.62rem}
- h1{font-size:3.6rem;margin:3px 0 10px}
- p{line-height:1.75}
+ header{display:block;text-align:center}
+ header img{height:53vw}
+ h1{font-size:2.25rem;margin:18px 0 10px}
+ p{margin:0 0 18px;font-size:clamp(.69rem,3.2vw,.85rem);letter-spacing:0}
  h2{margin:24px 0 6px}
  .links{display:block}
  .links a{display:grid;grid-template-columns:42px 1fr 22px;text-align:left;gap:5px 16px;padding:22px 0}
@@ -79,10 +73,9 @@ footer svg{width:18px;height:18px}
 <body>
 <main>
 <header>
-  <img src="harbor.webp" alt="" width="2172" height="724">
-  <small>PERSONAL JOURNAL</small>
   <h1>teru_luce</h1>
-  <p>ディズニーの物語と、<br>旅先で見つけたものを綴ります。</p>
+  <p>ディズニーの物語と、旅先で見つけたものを綴ります。</p>
+  <img src="harbor.webp" alt="メディテレーニアンハーバーをイメージした色鉛筆画。水面の向こうに帆船と要塞、プロメテウス火山が見える。" width="2172" height="724">
 </header>
 <nav aria-labelledby="contents">
 <h2 id="contents">CONTENTS</h2>

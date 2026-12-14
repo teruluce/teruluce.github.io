@@ -245,5 +245,12 @@
     <footer>&copy; TERU_LUCE_</footer>
 
   </main>
+<script>
+  for (const type of ['contextmenu', 'dragstart']) {
+    document.addEventListener(type, event => {
+      if (event.target instanceof HTMLImageElement) event.preventDefault();
+    });
+  }
+</script>
 </body>
 </html>

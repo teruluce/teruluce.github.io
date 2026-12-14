@@ -24,52 +24,100 @@
   "url": "https://teruluce.github.io/"
 }
 </script>
+<link rel="preload" href="harbor.webp" as="image">
 <style>
-  :root { --paper:#f4ecd8; --ink:#4a3526; --burgundy:#7a2e3a; --gold:#a8873d; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--paper); color:var(--ink);
-         font-family: "Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
-         line-height:1.8; }
-  main { max-width:640px; margin:0 auto; padding:56px 20px 40px; text-align:center; }
-  h1 { font-size:2rem; letter-spacing:.08em; margin:0 0 4px; }
-  .sub { color:var(--gold); font-size:.85rem; letter-spacing:.2em; margin-bottom:32px; }
-  .lead { font-size:.95rem; margin-bottom:36px; }
-  .card { display:block; text-decoration:none; color:inherit; background:#fbf6e8;
-          border:1px solid var(--gold); padding:20px 18px; margin:0 0 16px; }
-  .card strong { display:block; color:var(--burgundy); font-size:1.15rem; letter-spacing:.04em; }
-  .card span { font-size:.88rem; }
-  .card:hover { background:#fff; }
-  h2 { margin: 36px 0 16px; font-size: 1.2rem; }
-  .card:focus-visible { outline: 3px solid var(--burgundy); outline-offset: 3px; }
-  footer { margin-top:40px; font-size:.8rem; }
-  footer a { color:var(--burgundy); }
+*{box-sizing:border-box}
+body{margin:0;background:#fffbf2;color:#193852;font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+header{position:relative;isolation:isolate;display:grid;align-content:center;padding:3rem 8%;min-height:33.333vw;background:#ffebcd;border-bottom:1px solid #c6ab76}
+header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% center;z-index:-1}
+h1{font-size:clamp(4rem,7.3vw,10rem);font-weight:400;line-height:1.1;letter-spacing:-.045em;margin:12px 0 20px}
+p{margin:0;line-height:2;font-size:clamp(.9rem,1.15vw,1.3rem);letter-spacing:.05em}
+small,h2{font:600 .72rem/1.5 Arial,sans-serif;letter-spacing:.23em;color:#895428}
+small{display:flex;gap:12px;align-items:center}
+small:before{content:"✦";font-size:1.35rem}
+nav,footer{width:min(86%,1160px);margin:auto}
+h2{display:flex;align-items:center;gap:18px;margin:40px 0 32px}
+h2:before,h2:after{content:"";height:1px;background:#d4c4a4;flex:1}
+.links{display:grid;grid-template-columns:repeat(3,1fr)}
+a{color:inherit;text-decoration:none}
+.links a{position:relative;padding:4px 10%;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+.links a+a{border-left:1px solid #d4c4a4}
+svg{width:56px;height:56px;stroke:currentColor;stroke-width:1.55;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.gold{fill:#f4d38c;stroke:#946328}
+strong{font-size:clamp(1.35rem,2vw,2rem);font-weight:500}
+span,footer{font: .88rem/1.9 system-ui,sans-serif;color:#475565}
+.links a:after{content:"";width:34px;height:14px;margin-top:auto;background:currentColor;clip-path:polygon(0 45%,90% 45%,70% 5%,77% 5%,100% 50%,77% 95%,70% 95%,90% 55%,0 55%);transition:transform .2s}
+a:hover,a:focus-visible{color:#984927}
+a:hover:after{transform:translateX(6px)}
+a:focus-visible{outline:2px solid;outline-offset:5px}
+footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #d4c4a4;margin-top:36px;padding:22px 0 32px;font-size:.76rem}
+footer a{font:1rem Georgia,serif;color:#193852;display:flex;align-items:center;gap:8px}
+footer svg{width:18px;height:18px}
+@media(max-width:900px){
+ header{padding:36px 6%;min-height:38vw}
+ h1{font-size:7vw}
+ p{font-size:.82rem}
+ .links a{padding:4px 6%}
+}
+@media(max-width:740px){
+ header{text-align:center;padding:26px 0 49vw;background:linear-gradient(#fff0d8,#ffebcd)}
+ header img{top:auto;height:50vw;object-position:right bottom;mask-image:linear-gradient(transparent,#000 12%)}
+ small{justify-content:center;font-size:.62rem}
+ h1{font-size:3.6rem;margin:3px 0 10px}
+ p{line-height:1.75}
+ h2{margin:24px 0 6px}
+ .links{display:block}
+ .links a{display:grid;grid-template-columns:42px 1fr 22px;text-align:left;gap:5px 16px;padding:22px 0}
+ .links a+a{border:0;border-top:1px solid #dfd4be}
+ .links svg{width:100%;grid-row:1/3}
+ .links a:after{grid-area:1/3/3/4;width:22px;margin:auto}
+ span{font-size:.8rem;line-height:1.7}
+ footer{flex-direction:column-reverse;gap:18px;margin-top:6px;text-align:center}
+}
 </style>
 </head>
 <body>
 <main>
+<header>
+  <img src="harbor.webp" alt="" width="2172" height="724">
+  <small>PERSONAL JOURNAL</small>
   <h1>teru_luce</h1>
-  <div class="sub">DISNEY · BACKGROUND &amp; STORY</div>
-  <p class="lead">ディズニーの背景や物語を掘り下げる、個人運営のサイトの入口です。</p>
-
-  <a class="card" href="https://teruluce.github.io/disney-bgs/">
-    <strong>BGS Chronicles</strong>
-    <span>東京ディズニーリゾートの背景設定・歴史・演出を読み解く資料集</span>
-  </a>
-
-  <a class="card" href="https://teruluce.github.io/disney-discovery/">
-    <strong>Disney Discovery</strong>
-    <span>ディズニーの新しい発見を紹介するサイト</span>
-  </a>
-
-  <a class="card" href="/travel/korea-2024/">
-    <strong>韓国旅行記</strong>
-    <span>昔の旅路をたどって</span>
-  </a>
-
-  <footer>
-    <a href="https://www.instagram.com/teru_luce_">Instagram</a><br>
-    当サイトは個人が運営する非公式のファンサイトです。
-  </footer>
+  <p>ディズニーの物語と、<br>旅先で見つけたものを綴ります。</p>
+</header>
+<nav aria-labelledby="contents">
+<h2 id="contents">CONTENTS</h2>
+<div class="links">
+<a href="https://teruluce.github.io/disney-bgs/">
+  <svg aria-hidden="true" viewBox="0 0 56 56">
+    <path d="M28 18Q18 10 7 13V42Q18 39 28 46Q38 39 49 42V13Q38 10 28 18V46M7 17H3V47Q17 44 28 49Q39 44 53 47V17H49M12 20L22 22M12 26L22 28M12 32L22 34"/>
+    <path class="gold" d="M39 19Q40 27 46 28Q40 29 39 37Q38 29 32 28Q38 27 39 19Z"/>
+  </svg>
+  <strong>BGS Chronicles</strong>
+  <span>東京ディズニーリゾートの背景設定・歴史・演出を読み解く資料集</span>
+</a>
+<a href="https://teruluce.github.io/disney-discovery/">
+  <svg aria-hidden="true" viewBox="0 0 56 56">
+    <circle cx="28" cy="31" r="21"/><circle cx="28" cy="31" r="17"/><circle cx="28" cy="6" r="4"/>
+    <path d="M28 14v3M28 45v3M11 31h3M42 31h3M38 21L24 27L18 41L32 35Z"/>
+    <path class="gold" d="M38 21L24 27L32 35Z"/>
+  </svg>
+  <strong>Disney Discovery</strong>
+  <span>ディズニーの新しい発見を紹介するサイト</span>
+</a>
+<a href="/travel/korea-2024/">
+  <svg aria-hidden="true" viewBox="0 0 56 56">
+    <path class="gold" d="M22 15V6H34V15Z"/>
+    <path d="M4 31H52L43 43H12ZM10 31V23H45V31M15 23V15H39V23M20 19H22M27 19H29M34 19H36M15 27H17M23 27H25M31 27H33M39 27H41M3 48q5 4 10 0t10 0t10 0t10 0t10 0"/>
+  </svg>
+  <strong>韓国旅行記</strong>
+  <span>昔の旅路をたどって<br>下関から釜山を経て、ソウルへ。</span>
+</a>
+</div>
+</nav>
 </main>
+<footer>
+  当サイトは個人が運営する非公式のファンサイトです。
+  <a href="https://www.instagram.com/teru_luce_"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="5"/><circle cx="18" cy="6" r=".7"/></svg>Instagram ↗</a>
+</footer>
 </body>
 </html>

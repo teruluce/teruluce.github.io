@@ -85,6 +85,7 @@
     figure img { display:block; width:100%; height:auto; }
     figcaption { font-size:.8rem; color:var(--muted); text-align:center; margin-top:.5rem; }
   </style>
+<style>img { -webkit-user-drag: none; -webkit-touch-callout: none; }</style>
 </head>
 <body>
 <main><article>
@@ -242,5 +243,12 @@
   </div>
 </article></main>
 <footer><div class="wrap"><a href="https://teruluce.github.io/">teru_luce トップに戻る</a></div></footer>
+<script>
+  for (const type of ['contextmenu', 'dragstart']) {
+    document.addEventListener(type, event => {
+      if (event.target instanceof HTMLImageElement) event.preventDefault();
+    });
+  }
+</script>
 </body>
 </html>

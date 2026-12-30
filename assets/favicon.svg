@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="teru_luce">
+  <defs>
+    <clipPath id="tl-frame">
+      <rect width="64" height="64" rx="12"/>
+    </clipPath>
+    <clipPath id="tl-left">
+      <polygon points="0,0 40,0 24,64 0,64"/>
+    </clipPath>
+    <clipPath id="tl-right">
+      <polygon points="40,0 64,0 64,64 24,64"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#tl-frame)">
+    <!-- Left half: BGS Chronicles archival dark & gold -->
+    <rect width="64" height="64" fill="#141C17" clip-path="url(#tl-left)"/>
+    <!-- Right half: Disney Discovery spruce teal -->
+    <rect width="64" height="64" fill="#355B50" clip-path="url(#tl-right)"/>
+    <!-- Subtle diagonal seam echoing portal layout -->
+    <line x1="40" y1="0" x2="24" y2="64" stroke="#F5EDD8" stroke-width="2"/>
+    <!-- Left mark: antique gold archival star/compass ray -->
+    <path d="M18 22 L20 30 L27 32 L20 34 L18 42 L16 34 L9 32 L16 30 Z" fill="#C39B50"/>
+    <!-- Right mark: warm alabaster discovery four-point star -->
+    <path d="M46 22 Q47.6 30.4 55 32 Q47.6 33.6 46 42 Q44.4 33.6 37 32 Q44.4 30.4 46 22 Z" fill="#F8F7F3"/>
+  </g>
+</svg>
